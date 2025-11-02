@@ -1,0 +1,6 @@
+psycopg[binary]
+sqlalchemy
+pandas
+scikit-learn
+joblib
+scipy

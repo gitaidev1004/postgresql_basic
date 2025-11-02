@@ -1,0 +1,11 @@
+# auto_explain.conf.snippet
+# Add these lines to postgresql.conf (requires shared_preload_libraries restart)
+shared_preload_libraries = 'auto_explain,pg_stat_statements'
+# auto_explain settings
+auto_explain.log_min_duration = 500       # milliseconds, log plans slower than this
+auto_explain.log_analyze = on
+auto_explain.log_buffers = on
+auto_explain.log_timing = on
+# Optional: to log statement parameters (be careful with PII)
+# auto_explain.log_verbose = on
+# Note: after editing postgresql.conf, restart the server to load shared_preload_libraries.

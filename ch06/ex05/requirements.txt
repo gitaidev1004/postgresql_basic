@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+psycopg[binary]
+sqlalchemy
+fastapi
+uvicorn
+joblib
